@@ -86,3 +86,9 @@ Le compte rendu détaillé avec toutes les captures et configurations est dispon
 **Kalidou BALDE**
 Master 2 Cybersécurité - SWISS UMEF Dakar
 2026 - 2027
+
+## Démonstration vidéo
+
+**[Regarder la présentation complète du projet NETCORP](https://drive.google.com/file/d/1XiW96A4wrili61nq4Mzq9XJgT30_T_ll/view?usp=sharing)**
+
+Vidéo de présentation : architecture du réseau, plan d’adressage VLSM, puis tests du DHCP, du DNS, du routage inter-VLAN et de l’accès vers l’extérieur.
